@@ -21,7 +21,7 @@ The color-enhanced picture is shown on the TV. If the PC has its own screen (for
 
 **[Download ColorblindTV for Windows (v1.0.10)](https://github.com/medhed9/ColorblindTV/releases/download/v1.0.10/ColorblindTV_Setup_1.0.10.exe)**
 
-Version 1.0.9 · 36 MB · Windows 10 and 11 (64-bit) · Free
+Version 1.0.10 · 36 MB · Windows 10 and 11 (64-bit) · Free
 
 ## Install
 

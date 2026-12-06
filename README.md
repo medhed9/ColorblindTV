@@ -20,9 +20,10 @@ own apps which send video straight to the TV are not color enhanced.
 
 ## Download
 
-**[Download ColorblindTV for Windows (v1.2.0)](https://github.com/medhed9/ColorblindTV/releases/download/v1.2.0/ColorblindTV_Setup_1.2.0.exe)**
+**[Download ColorblindTV for Windows (v1.2.1)](https://github.com/medhed9/ColorblindTV/releases/download/v1.2.1/ColorblindTV_Setup_1.2.1.exe)**
 
-Requires Windows 10 or 11.
+Requires a PC with a recent Intel processor (12th-gen Intel Core or newer, or Intel N100 / N150),
+or a PC with Windows 11 version 24H2 or newer. Setup checks this for you before installing anything.
 
 ## How to install
 
@@ -33,16 +34,18 @@ Requires Windows 10 or 11.
 
 ## Which version you get
 
-The installer checks your PC and picks the best version by itself. You don't need to choose.
+The installer checks your PC and picks the right version by itself. You don't need to choose.
 
 | Your PC | Version installed |
 | --- | --- |
 | Newer Intel processor (12th-gen Intel Core or newer, or Intel N100 / N150) | **Standard**: the correction is done by the graphics chip itself |
 | Other PCs with Windows 11 version 24H2 or newer | **Desktop**: the correction is done by Windows' own screen drawing |
-| Everything else (Windows 10, older Windows 11) | **Compatibility mode**: watch Netflix and other protected video in the ColorblindTV Browser (Ctrl+Alt+B), which uses Google Chrome |
+
+Other PCs (for example Windows 10, or Windows 11 before version 24H2) can't run ColorblindTV.
+If Windows Update offers Windows 11 version 24H2 or newer for your PC, install it first.
 
 To see which version your PC has, look in the `C:\ColorblindTV` folder: it contains a folder named
-**IGCL** (Standard), **DWM** (Desktop) or **Overlay** (Compatibility mode).
+**IGCL** (Standard) or **DWM** (Desktop).
 
 **Desktop version and Windows updates:** this version depends on parts of Windows that Microsoft
 sometimes changes in its monthly updates. If the TV picture stops being corrected after a Windows

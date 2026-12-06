@@ -10,7 +10,7 @@ ColorblindTV runs on a Windows PC connected to your TV. This guide explains how 
 
 ## What you need
 
-- A Windows 10 or Windows 11 PC (64-bit).  I use a mini PC, BMax Mini PC B4 Ultra, and leave it on continuously.
+- A Windows PC (64-bit) with either a recent Intel processor (12th-gen Intel Core or newer, or Intel N100 / N150) or Windows 11 version 24H2 or newer. Setup checks this for you before installing anything.  I use a mini PC, BMax Mini PC B4 Ultra, and leave it on continuously.
 - An HDMI cable connecting the PC to your TV
 - A web browser such as Edge or Chrome, or dedicated apps for watching Netflix, YouTube, Prime Video, Xfinity and other video sources on the PC
 - A keyboard and mouse (I use the Logitech K400 Plus Wireless Keyboard).  A wireless TV-style remote is optional (I use the Rii MX3 air mouse).
@@ -19,15 +19,15 @@ The color-enhanced picture is shown on the TV. If the PC has its own screen (for
 
 ## Download
 
-**[Download ColorblindTV for Windows (v1.2.0)](https://github.com/medhed9/ColorblindTV/releases/download/v1.2.0/ColorblindTV_Setup_1.2.0.exe)**
+**[Download ColorblindTV for Windows (v1.2.1)](https://github.com/medhed9/ColorblindTV/releases/download/v1.2.1/ColorblindTV_Setup_1.2.1.exe)**
 
-Version 1.2.0 · 36 MB · Windows 10 and 11 (64-bit) · Free
+Version 1.2.1 · 36 MB · Windows 10 and 11 (64-bit) · Free
 
 ## Install
 
 1. Connect the PC to the TV and turn the TV on.
 2. Click the download link above.
-3. Open your Downloads folder and double-click **ColorblindTV_Setup_1.2.0.exe**.
+3. Open your Downloads folder and double-click **ColorblindTV_Setup_1.2.1.exe**.
 4. When Windows asks **"Do you want to allow this app to make changes to your device?"**, click **Yes**.
 5. Click **Next**, read the notice, and click **I Agree**.
 6. Wait a few minutes while setup finishes. No internet connection is needed: everything ColorblindTV uses is included in the download. Setup checks your PC and installs the right version automatically (see [Which version you get](#which-version-you-get)). The setup window says which one it chose.
@@ -35,15 +35,16 @@ Version 1.2.0 · 36 MB · Windows 10 and 11 (64-bit) · Free
 
 ## Which version you get
 
-ColorblindTV has three versions. They look and work the same, with the same Control Panel, Color Test and shortcuts. Setup picks the best one for your PC by itself.
+ColorblindTV has two versions. They look and work the same, with the same Control Panel, Color Test and shortcuts. Setup picks the best one for your PC by itself.
 
 | Your PC | Version installed |
 |---|---|
 | Newer Intel processor (12th-gen Intel Core or newer, or Intel N100 / N150) | **Standard**: the graphics chip itself does the correction |
 | Other PCs with Windows 11 version 24H2 or newer | **Desktop**: Windows' own screen drawing does the correction. A small smiley icon appears next to the clock while it is on. |
-| Everything else (Windows 10, older Windows 11) | **Compatibility mode**: watch Netflix and other protected video in the **ColorblindTV Browser** (Ctrl+Alt+B), which uses Google Chrome |
 
-To see which version you have, open the **C:\ColorblindTV** folder: it contains a folder named **IGCL** (Standard), **DWM** (Desktop) or **Overlay** (Compatibility mode).
+Other PCs (for example Windows 10, or Windows 11 before version 24H2) can't run ColorblindTV. Setup tells you this before installing anything. If Windows Update offers Windows 11 version 24H2 or newer for your PC, install it and run setup again.
+
+To see which version you have, open the **C:\ColorblindTV** folder: it contains a folder named **IGCL** (Standard) or **DWM** (Desktop).
 
 For every version, Windows HDR must be switched off for the TV (Settings > System > Display > choose the TV > turn off "Use HDR"). Setup warns you if it is on.
 
@@ -62,11 +63,10 @@ ColorblindTV is controlled with a few keyboard shortcuts. They work from anywher
 | **Ctrl+Alt+Plus** / **Ctrl+Alt+Minus** | Stronger / weaker: the next higher or lower preset, without opening the Control Panel |
 | **Ctrl+Alt+F** | Full screen again, if a website didn't switch to full screen |
 | **Ctrl+Alt+R** | Choose buttons on a TV-style remote for the Control Panel and the Color Test |
-| **Ctrl+Alt+B** | Compatibility mode only: open the ColorblindTV Browser for Netflix and other protected video |
 
 ### Watching TV
 
-1. Open a video in Edge. (In Compatibility mode, use the ColorblindTV Browser, **Ctrl+Alt+B**, for Netflix and other protected video.)
+1. Open a video in Edge.
 2. Press **Ctrl+Alt+T**. The picture moves to the TV, the enhancement turns on and the video fills the screen.
 3. When you are finished, press **Ctrl+Alt+L**.
 
@@ -165,7 +165,7 @@ watching, without opening the Control Panel.
 ## Troubleshooting
 
 - **"Windows protected your PC":** Click **More info**, then **Run anyway**.
-- **Your antivirus program blocks setup:** Allow ColorblindTV_Setup_1.2.0.exe in your antivirus program and run it again.
+- **Your antivirus program blocks setup:** Allow ColorblindTV_Setup_1.2.1.exe in your antivirus program and run it again.
 - **Nothing appears on the TV:** Check that the TV is set to the HDMI input the PC is plugged into.
 - **The colors are not enhanced:** Check that Windows HDR is off for the TV (see [Which version you get](#which-version-you-get)), then press **Ctrl+Alt+T**.
 - **The enhancement stopped working after a Windows update (Desktop version):** This version depends on parts of Windows that Microsoft sometimes changes in its monthly updates. Press **Ctrl+Alt+L** to turn ColorblindTV off, and check the [download page](https://github.com/medhed9/ColorblindTV/releases) for a newer release.

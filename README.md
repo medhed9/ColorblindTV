@@ -13,14 +13,15 @@ either in a browser such as Edge or Chrome, or in an app such as Netflix,
 YouTube, Xfinity, or a video game.
 
 The color-enhanced picture is shown on a TV connected to the PC with an HDMI
-cable. The PC's own screen (for example, a laptop screen) is not changed.
+cable. On PCs that use the Desktop version (see below), the laptop's own screen is enhanced
+too, so you can also watch on the laptop alone, without a TV.
 
 Only video that plays on the PC is enhanced. Cable boxes, antennas, streaming devices and the TV’s
 own apps which send video straight to the TV are not color enhanced.
 
 ## Download
 
-**[Download ColorblindTV for Windows (v1.2.1)](https://github.com/medhed9/ColorblindTV/releases/download/v1.2.1/ColorblindTV_Setup_1.2.1.exe)**
+**[Download ColorblindTV for Windows (v1.2.2)](https://github.com/medhed9/ColorblindTV/releases/download/v1.2.2/ColorblindTV_Setup_1.2.2.exe)**
 
 Requires a PC with a recent Intel processor (12th-gen Intel Core or newer, or Intel N100 / N150),
 or a PC with Windows 11 version 24H2 or newer. Setup checks this for you before installing anything.
@@ -39,7 +40,7 @@ The installer checks your PC and picks the right version by itself. You don't ne
 | Your PC | Version installed |
 | --- | --- |
 | Newer Intel processor (12th-gen Intel Core or newer, or Intel N100 / N150) | **Standard**: the correction is done by the graphics chip itself |
-| Other PCs with Windows 11 version 24H2 or newer | **Desktop**: the correction is done by Windows' own screen drawing |
+| Other PCs with Windows 11 version 24H2 or newer | **Desktop**: the correction is done by Windows' own screen drawing, on the TV and on the laptop's own screen |
 
 Other PCs (for example Windows 10, or Windows 11 before version 24H2) can't run ColorblindTV.
 If Windows Update offers Windows 11 version 24H2 or newer for your PC, install it first.

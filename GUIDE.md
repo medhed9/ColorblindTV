@@ -15,19 +15,19 @@ ColorblindTV runs on a Windows PC connected to your TV. This guide explains how 
 - A web browser such as Edge or Chrome, or dedicated apps for watching Netflix, YouTube, Prime Video, Xfinity and other video sources on the PC
 - A keyboard and mouse (I use the Logitech K400 Plus Wireless Keyboard).  A wireless TV-style remote is optional (I use the Rii MX3 air mouse).
 
-The color-enhanced picture is shown on the TV. If the PC has its own screen (for example, a laptop screen), it is not changed. Only video that plays on the PC is enhanced. Cable boxes, antennas, streaming devices and the TV’s own apps which send video straight to the TV are not color enhanced.
+The color-enhanced picture is shown on the TV. With the Desktop version (see [Which version you get](#which-version-you-get)), a laptop's own screen is enhanced too, so you can also watch on the laptop alone, without a TV. Only video that plays on the PC is enhanced. Cable boxes, antennas, streaming devices and the TV’s own apps which send video straight to the TV are not color enhanced.
 
 ## Download
 
-**[Download ColorblindTV for Windows (v1.2.1)](https://github.com/medhed9/ColorblindTV/releases/download/v1.2.1/ColorblindTV_Setup_1.2.1.exe)**
+**[Download ColorblindTV for Windows (v1.2.2)](https://github.com/medhed9/ColorblindTV/releases/download/v1.2.2/ColorblindTV_Setup_1.2.2.exe)**
 
-Version 1.2.1 · 36 MB · Windows 10 and 11 (64-bit) · Free
+Version 1.2.2 · 36 MB · Windows 10 and 11 (64-bit) · Free
 
 ## Install
 
 1. Connect the PC to the TV and turn the TV on.
 2. Click the download link above.
-3. Open your Downloads folder and double-click **ColorblindTV_Setup_1.2.1.exe**.
+3. Open your Downloads folder and double-click **ColorblindTV_Setup_1.2.2.exe**.
 4. When Windows asks **"Do you want to allow this app to make changes to your device?"**, click **Yes**.
 5. Click **Next**, read the notice, and click **I Agree**.
 6. Wait a few minutes while setup finishes. No internet connection is needed: everything ColorblindTV uses is included in the download. Setup checks your PC and installs the right version automatically (see [Which version you get](#which-version-you-get)). The setup window says which one it chose.
@@ -40,11 +40,13 @@ ColorblindTV has two versions. They look and work the same, with the same Contro
 | Your PC | Version installed |
 |---|---|
 | Newer Intel processor (12th-gen Intel Core or newer, or Intel N100 / N150) | **Standard**: the graphics chip itself does the correction |
-| Other PCs with Windows 11 version 24H2 or newer | **Desktop**: Windows' own screen drawing does the correction. A small smiley icon appears next to the clock while it is on. |
+| Other PCs with Windows 11 version 24H2 or newer | **Desktop**: Windows' own screen drawing does the correction, on the TV and on the laptop's own screen. A small smiley icon appears next to the clock while it is on. |
 
 Other PCs (for example Windows 10, or Windows 11 before version 24H2) can't run ColorblindTV. Setup tells you this before installing anything. If Windows Update offers Windows 11 version 24H2 or newer for your PC, install it and run setup again.
 
 To see which version you have, open the **C:\ColorblindTV** folder: it contains a folder named **IGCL** (Standard) or **DWM** (Desktop).
+
+**Desktop version without a TV:** the laptop's own screen is enhanced, so you can watch on the laptop alone. When you plug in a TV, it is enhanced too within a few seconds, with nothing to press. **Ctrl+Alt+L** (or **Disable** in the Control Panel) turns the enhancement off on both screens, and it stays off, even if you plug in a TV, until you turn it on again with **Ctrl+Alt+T**, the Control Panel or Ctrl+Alt+Plus. After a restart, ColorblindTV comes back the way you left it: on or off.
 
 For every version, Windows HDR must be switched off for the TV (Settings > System > Display > choose the TV > turn off "Use HDR"). Setup warns you if it is on.
 
@@ -165,7 +167,7 @@ watching, without opening the Control Panel.
 ## Troubleshooting
 
 - **"Windows protected your PC":** Click **More info**, then **Run anyway**.
-- **Your antivirus program blocks setup:** Allow ColorblindTV_Setup_1.2.1.exe in your antivirus program and run it again.
+- **Your antivirus program blocks setup:** Allow ColorblindTV_Setup_1.2.2.exe in your antivirus program and run it again.
 - **Nothing appears on the TV:** Check that the TV is set to the HDMI input the PC is plugged into.
 - **The colors are not enhanced:** Check that Windows HDR is off for the TV (see [Which version you get](#which-version-you-get)), then press **Ctrl+Alt+T**.
 - **The enhancement stopped working after a Windows update (Desktop version):** This version depends on parts of Windows that Microsoft sometimes changes in its monthly updates. Press **Ctrl+Alt+L** to turn ColorblindTV off, and check the [download page](https://github.com/medhed9/ColorblindTV/releases) for a newer release.
